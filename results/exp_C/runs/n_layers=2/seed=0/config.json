@@ -1,0 +1,14 @@
+{
+  "n_train": 2000,
+  "hidden_sizes": [
+    10,
+    10
+  ],
+  "activation": "tanh",
+  "optimizer": "adam",
+  "lr": 0.01,
+  "batch_size": 64,
+  "max_epochs": 2000,
+  "patience": 100,
+  "seed": 0
+}

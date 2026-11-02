@@ -18,9 +18,10 @@ Chạy các lệnh sau ở thư mục gốc của project:
 python -m src.data
 python -m experiments.run_A
 python -m experiments.run_B
+python -m experiments.run_C
 ```
 
-Lệnh đầu sinh dữ liệu và vẽ hình dữ liệu, hai lệnh sau chạy thí nghiệm A và B. Có thể thêm --quick để chạy thử nhanh hoặc --seeds để đổi danh sách seed.
+Lệnh đầu sinh dữ liệu và vẽ hình dữ liệu, các lệnh sau chạy thí nghiệm A, B và C. Có thể thêm --quick để chạy thử nhanh hoặc --seeds để đổi danh sách seed.
 
 Để xem notebook demo: pip install notebook, sau đó chạy jupyter notebook demo.ipynb.
 
