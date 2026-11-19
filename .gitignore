@@ -6,5 +6,5 @@ venv/
 .vscode/
 .idea/
 .DS_Store
-results/*_quick/
-results/demo_run/
+BTL01_Function_Approximation_MLP/results/*_quick/
+BTL01_Function_Approximation_MLP/results/demo_run/
