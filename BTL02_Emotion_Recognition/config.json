@@ -1,0 +1,16 @@
+{
+  "exp_name": "exp00_smoke_test_lr1e-4",
+  "arch": "medium1",
+  "model_kwargs": {},
+  "optimizer": "adam",
+  "lr": 0.0001,
+  "batch_size": 64,
+  "epochs": 3,
+  "patience": 10,
+  "use_aug": true,
+  "use_scheduler": false,
+  "seed": 42,
+  "mean": 0.5077425837516785,
+  "std": 0.2550089359283447,
+  "note": "Chay thu lai: lr 1e-3 bi ket (doan toan Happy), giam lr xuong 1e-4 theo code cua thay"
+}

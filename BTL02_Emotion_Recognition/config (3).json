@@ -1,0 +1,16 @@
+{
+  "exp_name": "exp00_smoke_test",
+  "arch": "medium1",
+  "model_kwargs": {},
+  "optimizer": "adam",
+  "lr": 0.001,
+  "batch_size": 64,
+  "epochs": 2,
+  "patience": 10,
+  "use_aug": true,
+  "use_scheduler": false,
+  "seed": 42,
+  "mean": 0.5077425837516785,
+  "std": 0.2550089359283447,
+  "note": "Chay thu 2 epoch de kiem tra code"
+}
