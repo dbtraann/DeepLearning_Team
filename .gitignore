@@ -8,3 +8,5 @@ venv/
 .DS_Store
 BTL01_Function_Approximation_MLP/results/*_quick/
 BTL01_Function_Approximation_MLP/results/demo_run/
+BTL02_Emotion_Recognition/data/*.csv
+BTL02_Emotion_Recognition/**/*.pt
