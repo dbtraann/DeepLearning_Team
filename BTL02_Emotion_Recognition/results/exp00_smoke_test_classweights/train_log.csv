@@ -1,0 +1,2 @@
+epoch,train_loss,train_acc,valid_loss,valid_acc,lr,has_best,time_s,stop_info
+1,1.9373821368174782,0.19161238635967814,1.9179162982779647,0.20117024240735581,0.0001,True,29.9,
