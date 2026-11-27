@@ -1,0 +1,28 @@
+{
+  "exp_name": "exp09_vgg16_imagenet",
+  "arch": "vgg16_imagenet",
+  "model_kwargs": {},
+  "image_size": 128,
+  "image_channels": 3,
+  "optimizer": "sgd",
+  "lr": 0.001,
+  "weight_decay": 0.0001,
+  "batch_size": 64,
+  "epochs": 35,
+  "patience": 10,
+  "use_aug": true,
+  "scheduler": "plateau",
+  "use_class_weights": false,
+  "seed": 42,
+  "mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "note": "Transfer Learning VGG16 ImageNet 128x128x3"
+}
