@@ -1,0 +1,14 @@
+{
+  "epoch": 40,
+  "train_loss": 0.7681013504690402,
+  "train_acc": 0.7176495175728865,
+  "valid_loss": 0.9636339581288412,
+  "valid_acc": 0.6642518807467261,
+  "lr": 4e-05,
+  "has_best": true,
+  "time_s": 14.7,
+  "stop_info": "",
+  "test_acc": 0.679019225410978,
+  "test_macro_f1": 0.6393448045484069,
+  "total_time_s": 581.3
+}
