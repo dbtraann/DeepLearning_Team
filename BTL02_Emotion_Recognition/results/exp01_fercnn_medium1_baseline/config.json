@@ -1,0 +1,22 @@
+{
+  "exp_name": "exp01_fercnn_medium1_baseline",
+  "arch": "medium1",
+  "model_kwargs": {
+    "use_bn": false
+  },
+  "image_size": 48,
+  "image_channels": 1,
+  "optimizer": "adam",
+  "lr": 0.0001,
+  "weight_decay": 0.0,
+  "batch_size": 64,
+  "epochs": 35,
+  "patience": 10,
+  "use_aug": true,
+  "scheduler": null,
+  "use_class_weights": false,
+  "seed": 42,
+  "mean": 0.5077418684959412,
+  "std": 0.25500908493995667,
+  "note": "Baseline FERCNN medium1 (khong BN, Adam 1e-4)"
+}
