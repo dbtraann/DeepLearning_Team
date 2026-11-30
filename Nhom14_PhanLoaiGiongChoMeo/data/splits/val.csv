@@ -1,0 +1,730 @@
+file,label,class
+Abyssinian_101.jpg,0,Abyssinian
+Abyssinian_102.jpg,0,Abyssinian
+Abyssinian_11.jpg,0,Abyssinian
+Abyssinian_113.jpg,0,Abyssinian
+Abyssinian_119.jpg,0,Abyssinian
+Abyssinian_121.jpg,0,Abyssinian
+Abyssinian_127.jpg,0,Abyssinian
+Abyssinian_134.jpg,0,Abyssinian
+Abyssinian_149.jpg,0,Abyssinian
+Abyssinian_15.jpg,0,Abyssinian
+Abyssinian_156.jpg,0,Abyssinian
+Abyssinian_157.jpg,0,Abyssinian
+Abyssinian_169.jpg,0,Abyssinian
+Abyssinian_173.jpg,0,Abyssinian
+Abyssinian_18.jpg,0,Abyssinian
+Abyssinian_181.jpg,0,Abyssinian
+Abyssinian_182.jpg,0,Abyssinian
+Abyssinian_185.jpg,0,Abyssinian
+Abyssinian_192.jpg,0,Abyssinian
+Bengal_101.jpg,5,Bengal
+Bengal_106.jpg,5,Bengal
+Bengal_107.jpg,5,Bengal
+Bengal_110.jpg,5,Bengal
+Bengal_119.jpg,5,Bengal
+Bengal_123.jpg,5,Bengal
+Bengal_126.jpg,5,Bengal
+Bengal_130.jpg,5,Bengal
+Bengal_131.jpg,5,Bengal
+Bengal_132.jpg,5,Bengal
+Bengal_141.jpg,5,Bengal
+Bengal_152.jpg,5,Bengal
+Bengal_161.jpg,5,Bengal
+Bengal_167.jpg,5,Bengal
+Bengal_168.jpg,5,Bengal
+Bengal_173.jpg,5,Bengal
+Bengal_175.jpg,5,Bengal
+Bengal_179.jpg,5,Bengal
+Bengal_182.jpg,5,Bengal
+Bengal_187.jpg,5,Bengal
+Birman_103.jpg,6,Birman
+Birman_111.jpg,6,Birman
+Birman_115.jpg,6,Birman
+Birman_117.jpg,6,Birman
+Birman_128.jpg,6,Birman
+Birman_132.jpg,6,Birman
+Birman_135.jpg,6,Birman
+Birman_140.jpg,6,Birman
+Birman_149.jpg,6,Birman
+Birman_152.jpg,6,Birman
+Birman_155.jpg,6,Birman
+Birman_160.jpg,6,Birman
+Birman_163.jpg,6,Birman
+Birman_164.jpg,6,Birman
+Birman_167.jpg,6,Birman
+Birman_17.jpg,6,Birman
+Birman_178.jpg,6,Birman
+Birman_180.jpg,6,Birman
+Birman_182.jpg,6,Birman
+Birman_187.jpg,6,Birman
+Bombay_10.jpg,7,Bombay
+Bombay_100.jpg,7,Bombay
+Bombay_104.jpg,7,Bombay
+Bombay_105.jpg,7,Bombay
+Bombay_116.jpg,7,Bombay
+Bombay_119.jpg,7,Bombay
+Bombay_125.jpg,7,Bombay
+Bombay_126.jpg,7,Bombay
+Bombay_131.jpg,7,Bombay
+Bombay_152.jpg,7,Bombay
+Bombay_159.jpg,7,Bombay
+Bombay_162.jpg,7,Bombay
+Bombay_167.jpg,7,Bombay
+Bombay_169.jpg,7,Bombay
+Bombay_172.jpg,7,Bombay
+Bombay_180.jpg,7,Bombay
+Bombay_191.jpg,7,Bombay
+Bombay_198.jpg,7,Bombay
+British_Shorthair_103.jpg,9,British Shorthair
+British_Shorthair_105.jpg,9,British Shorthair
+British_Shorthair_119.jpg,9,British Shorthair
+British_Shorthair_120.jpg,9,British Shorthair
+British_Shorthair_122.jpg,9,British Shorthair
+British_Shorthair_124.jpg,9,British Shorthair
+British_Shorthair_133.jpg,9,British Shorthair
+British_Shorthair_15.jpg,9,British Shorthair
+British_Shorthair_159.jpg,9,British Shorthair
+British_Shorthair_162.jpg,9,British Shorthair
+British_Shorthair_163.jpg,9,British Shorthair
+British_Shorthair_166.jpg,9,British Shorthair
+British_Shorthair_169.jpg,9,British Shorthair
+British_Shorthair_170.jpg,9,British Shorthair
+British_Shorthair_177.jpg,9,British Shorthair
+British_Shorthair_181.jpg,9,British Shorthair
+British_Shorthair_189.jpg,9,British Shorthair
+British_Shorthair_195.jpg,9,British Shorthair
+British_Shorthair_200.jpg,9,British Shorthair
+British_Shorthair_204.jpg,9,British Shorthair
+Egyptian_Mau_10.jpg,11,Egyptian Mau
+Egyptian_Mau_100.jpg,11,Egyptian Mau
+Egyptian_Mau_104.jpg,11,Egyptian Mau
+Egyptian_Mau_108.jpg,11,Egyptian Mau
+Egyptian_Mau_119.jpg,11,Egyptian Mau
+Egyptian_Mau_120.jpg,11,Egyptian Mau
+Egyptian_Mau_126.jpg,11,Egyptian Mau
+Egyptian_Mau_128.jpg,11,Egyptian Mau
+Egyptian_Mau_133.jpg,11,Egyptian Mau
+Egyptian_Mau_134.jpg,11,Egyptian Mau
+Egyptian_Mau_140.jpg,11,Egyptian Mau
+Egyptian_Mau_141.jpg,11,Egyptian Mau
+Egyptian_Mau_147.jpg,11,Egyptian Mau
+Egyptian_Mau_151.jpg,11,Egyptian Mau
+Egyptian_Mau_154.jpg,11,Egyptian Mau
+Egyptian_Mau_171.jpg,11,Egyptian Mau
+Egyptian_Mau_175.jpg,11,Egyptian Mau
+Egyptian_Mau_182.jpg,11,Egyptian Mau
+Maine_Coon_100.jpg,20,Maine Coon
+Maine_Coon_101.jpg,20,Maine Coon
+Maine_Coon_110.jpg,20,Maine Coon
+Maine_Coon_123.jpg,20,Maine Coon
+Maine_Coon_13.jpg,20,Maine Coon
+Maine_Coon_131.jpg,20,Maine Coon
+Maine_Coon_134.jpg,20,Maine Coon
+Maine_Coon_138.jpg,20,Maine Coon
+Maine_Coon_141.jpg,20,Maine Coon
+Maine_Coon_147.jpg,20,Maine Coon
+Maine_Coon_153.jpg,20,Maine Coon
+Maine_Coon_154.jpg,20,Maine Coon
+Maine_Coon_157.jpg,20,Maine Coon
+Maine_Coon_163.jpg,20,Maine Coon
+Maine_Coon_175.jpg,20,Maine Coon
+Maine_Coon_176.jpg,20,Maine Coon
+Maine_Coon_18.jpg,20,Maine Coon
+Maine_Coon_182.jpg,20,Maine Coon
+Maine_Coon_211.jpg,20,Maine Coon
+Maine_Coon_219.jpg,20,Maine Coon
+Persian_101.jpg,23,Persian
+Persian_102.jpg,23,Persian
+Persian_104.jpg,23,Persian
+Persian_107.jpg,23,Persian
+Persian_12.jpg,23,Persian
+Persian_122.jpg,23,Persian
+Persian_133.jpg,23,Persian
+Persian_135.jpg,23,Persian
+Persian_138.jpg,23,Persian
+Persian_149.jpg,23,Persian
+Persian_156.jpg,23,Persian
+Persian_164.jpg,23,Persian
+Persian_17.jpg,23,Persian
+Persian_173.jpg,23,Persian
+Persian_176.jpg,23,Persian
+Persian_188.jpg,23,Persian
+Persian_192.jpg,23,Persian
+Persian_194.jpg,23,Persian
+Persian_197.jpg,23,Persian
+Persian_213.jpg,23,Persian
+Ragdoll_10.jpg,26,Ragdoll
+Ragdoll_105.jpg,26,Ragdoll
+Ragdoll_107.jpg,26,Ragdoll
+Ragdoll_111.jpg,26,Ragdoll
+Ragdoll_128.jpg,26,Ragdoll
+Ragdoll_13.jpg,26,Ragdoll
+Ragdoll_130.jpg,26,Ragdoll
+Ragdoll_151.jpg,26,Ragdoll
+Ragdoll_152.jpg,26,Ragdoll
+Ragdoll_153.jpg,26,Ragdoll
+Ragdoll_16.jpg,26,Ragdoll
+Ragdoll_161.jpg,26,Ragdoll
+Ragdoll_168.jpg,26,Ragdoll
+Ragdoll_170.jpg,26,Ragdoll
+Ragdoll_176.jpg,26,Ragdoll
+Ragdoll_182.jpg,26,Ragdoll
+Ragdoll_184.jpg,26,Ragdoll
+Ragdoll_195.jpg,26,Ragdoll
+Ragdoll_196.jpg,26,Ragdoll
+Ragdoll_198.jpg,26,Ragdoll
+Russian_Blue_10.jpg,27,Russian Blue
+Russian_Blue_100.jpg,27,Russian Blue
+Russian_Blue_102.jpg,27,Russian Blue
+Russian_Blue_103.jpg,27,Russian Blue
+Russian_Blue_104.jpg,27,Russian Blue
+Russian_Blue_108.jpg,27,Russian Blue
+Russian_Blue_109.jpg,27,Russian Blue
+Russian_Blue_112.jpg,27,Russian Blue
+Russian_Blue_115.jpg,27,Russian Blue
+Russian_Blue_120.jpg,27,Russian Blue
+Russian_Blue_125.jpg,27,Russian Blue
+Russian_Blue_128.jpg,27,Russian Blue
+Russian_Blue_140.jpg,27,Russian Blue
+Russian_Blue_143.jpg,27,Russian Blue
+Russian_Blue_148.jpg,27,Russian Blue
+Russian_Blue_159.jpg,27,Russian Blue
+Russian_Blue_166.jpg,27,Russian Blue
+Russian_Blue_168.jpg,27,Russian Blue
+Russian_Blue_169.jpg,27,Russian Blue
+Russian_Blue_174.jpg,27,Russian Blue
+Siamese_109.jpg,32,Siamese
+Siamese_110.jpg,32,Siamese
+Siamese_116.jpg,32,Siamese
+Siamese_122.jpg,32,Siamese
+Siamese_142.jpg,32,Siamese
+Siamese_147.jpg,32,Siamese
+Siamese_151.jpg,32,Siamese
+Siamese_152.jpg,32,Siamese
+Siamese_153.jpg,32,Siamese
+Siamese_160.jpg,32,Siamese
+Siamese_168.jpg,32,Siamese
+Siamese_172.jpg,32,Siamese
+Siamese_175.jpg,32,Siamese
+Siamese_180.jpg,32,Siamese
+Siamese_183.jpg,32,Siamese
+Siamese_188.jpg,32,Siamese
+Siamese_194.jpg,32,Siamese
+Siamese_195.jpg,32,Siamese
+Siamese_196.jpg,32,Siamese
+Siamese_201.jpg,32,Siamese
+Sphynx_102.jpg,33,Sphynx
+Sphynx_111.jpg,33,Sphynx
+Sphynx_116.jpg,33,Sphynx
+Sphynx_125.jpg,33,Sphynx
+Sphynx_130.jpg,33,Sphynx
+Sphynx_136.jpg,33,Sphynx
+Sphynx_139.jpg,33,Sphynx
+Sphynx_148.jpg,33,Sphynx
+Sphynx_153.jpg,33,Sphynx
+Sphynx_155.jpg,33,Sphynx
+Sphynx_156.jpg,33,Sphynx
+Sphynx_158.jpg,33,Sphynx
+Sphynx_171.jpg,33,Sphynx
+Sphynx_179.jpg,33,Sphynx
+Sphynx_181.jpg,33,Sphynx
+Sphynx_185.jpg,33,Sphynx
+Sphynx_19.jpg,33,Sphynx
+Sphynx_200.jpg,33,Sphynx
+Sphynx_205.jpg,33,Sphynx
+Sphynx_206.jpg,33,Sphynx
+american_bulldog_104.jpg,1,American Bulldog
+american_bulldog_106.jpg,1,American Bulldog
+american_bulldog_107.jpg,1,American Bulldog
+american_bulldog_110.jpg,1,American Bulldog
+american_bulldog_12.jpg,1,American Bulldog
+american_bulldog_120.jpg,1,American Bulldog
+american_bulldog_125.jpg,1,American Bulldog
+american_bulldog_13.jpg,1,American Bulldog
+american_bulldog_130.jpg,1,American Bulldog
+american_bulldog_131.jpg,1,American Bulldog
+american_bulldog_133.jpg,1,American Bulldog
+american_bulldog_137.jpg,1,American Bulldog
+american_bulldog_143.jpg,1,American Bulldog
+american_bulldog_164.jpg,1,American Bulldog
+american_bulldog_175.jpg,1,American Bulldog
+american_bulldog_176.jpg,1,American Bulldog
+american_bulldog_184.jpg,1,American Bulldog
+american_bulldog_19.jpg,1,American Bulldog
+american_bulldog_199.jpg,1,American Bulldog
+american_bulldog_200.jpg,1,American Bulldog
+american_pit_bull_terrier_100.jpg,2,American Pit Bull Terrier
+american_pit_bull_terrier_101.jpg,2,American Pit Bull Terrier
+american_pit_bull_terrier_115.jpg,2,American Pit Bull Terrier
+american_pit_bull_terrier_117.jpg,2,American Pit Bull Terrier
+american_pit_bull_terrier_121.jpg,2,American Pit Bull Terrier
+american_pit_bull_terrier_129.jpg,2,American Pit Bull Terrier
+american_pit_bull_terrier_13.jpg,2,American Pit Bull Terrier
+american_pit_bull_terrier_134.jpg,2,American Pit Bull Terrier
+american_pit_bull_terrier_14.jpg,2,American Pit Bull Terrier
+american_pit_bull_terrier_148.jpg,2,American Pit Bull Terrier
+american_pit_bull_terrier_150.jpg,2,American Pit Bull Terrier
+american_pit_bull_terrier_161.jpg,2,American Pit Bull Terrier
+american_pit_bull_terrier_162.jpg,2,American Pit Bull Terrier
+american_pit_bull_terrier_163.jpg,2,American Pit Bull Terrier
+american_pit_bull_terrier_168.jpg,2,American Pit Bull Terrier
+american_pit_bull_terrier_181.jpg,2,American Pit Bull Terrier
+american_pit_bull_terrier_182.jpg,2,American Pit Bull Terrier
+american_pit_bull_terrier_183.jpg,2,American Pit Bull Terrier
+american_pit_bull_terrier_187.jpg,2,American Pit Bull Terrier
+american_pit_bull_terrier_188.jpg,2,American Pit Bull Terrier
+basset_hound_103.jpg,3,Basset Hound
+basset_hound_107.jpg,3,Basset Hound
+basset_hound_11.jpg,3,Basset Hound
+basset_hound_117.jpg,3,Basset Hound
+basset_hound_119.jpg,3,Basset Hound
+basset_hound_124.jpg,3,Basset Hound
+basset_hound_125.jpg,3,Basset Hound
+basset_hound_127.jpg,3,Basset Hound
+basset_hound_134.jpg,3,Basset Hound
+basset_hound_143.jpg,3,Basset Hound
+basset_hound_146.jpg,3,Basset Hound
+basset_hound_149.jpg,3,Basset Hound
+basset_hound_153.jpg,3,Basset Hound
+basset_hound_155.jpg,3,Basset Hound
+basset_hound_158.jpg,3,Basset Hound
+basset_hound_162.jpg,3,Basset Hound
+basset_hound_169.jpg,3,Basset Hound
+basset_hound_178.jpg,3,Basset Hound
+basset_hound_182.jpg,3,Basset Hound
+basset_hound_187.jpg,3,Basset Hound
+beagle_104.jpg,4,Beagle
+beagle_105.jpg,4,Beagle
+beagle_108.jpg,4,Beagle
+beagle_112.jpg,4,Beagle
+beagle_115.jpg,4,Beagle
+beagle_116.jpg,4,Beagle
+beagle_118.jpg,4,Beagle
+beagle_129.jpg,4,Beagle
+beagle_139.jpg,4,Beagle
+beagle_14.jpg,4,Beagle
+beagle_145.jpg,4,Beagle
+beagle_150.jpg,4,Beagle
+beagle_152.jpg,4,Beagle
+beagle_155.jpg,4,Beagle
+beagle_157.jpg,4,Beagle
+beagle_160.jpg,4,Beagle
+beagle_165.jpg,4,Beagle
+beagle_181.jpg,4,Beagle
+beagle_187.jpg,4,Beagle
+beagle_189.jpg,4,Beagle
+boxer_103.jpg,8,Boxer
+boxer_107.jpg,8,Boxer
+boxer_114.jpg,8,Boxer
+boxer_117.jpg,8,Boxer
+boxer_120.jpg,8,Boxer
+boxer_122.jpg,8,Boxer
+boxer_124.jpg,8,Boxer
+boxer_129.jpg,8,Boxer
+boxer_139.jpg,8,Boxer
+boxer_14.jpg,8,Boxer
+boxer_145.jpg,8,Boxer
+boxer_146.jpg,8,Boxer
+boxer_150.jpg,8,Boxer
+boxer_155.jpg,8,Boxer
+boxer_160.jpg,8,Boxer
+boxer_168.jpg,8,Boxer
+boxer_17.jpg,8,Boxer
+boxer_173.jpg,8,Boxer
+boxer_18.jpg,8,Boxer
+boxer_183.jpg,8,Boxer
+chihuahua_10.jpg,10,Chihuahua
+chihuahua_103.jpg,10,Chihuahua
+chihuahua_104.jpg,10,Chihuahua
+chihuahua_112.jpg,10,Chihuahua
+chihuahua_116.jpg,10,Chihuahua
+chihuahua_123.jpg,10,Chihuahua
+chihuahua_127.jpg,10,Chihuahua
+chihuahua_129.jpg,10,Chihuahua
+chihuahua_131.jpg,10,Chihuahua
+chihuahua_133.jpg,10,Chihuahua
+chihuahua_135.jpg,10,Chihuahua
+chihuahua_136.jpg,10,Chihuahua
+chihuahua_138.jpg,10,Chihuahua
+chihuahua_154.jpg,10,Chihuahua
+chihuahua_156.jpg,10,Chihuahua
+chihuahua_165.jpg,10,Chihuahua
+chihuahua_170.jpg,10,Chihuahua
+chihuahua_175.jpg,10,Chihuahua
+chihuahua_177.jpg,10,Chihuahua
+chihuahua_18.jpg,10,Chihuahua
+english_cocker_spaniel_100.jpg,12,English Cocker Spaniel
+english_cocker_spaniel_102.jpg,12,English Cocker Spaniel
+english_cocker_spaniel_103.jpg,12,English Cocker Spaniel
+english_cocker_spaniel_106.jpg,12,English Cocker Spaniel
+english_cocker_spaniel_107.jpg,12,English Cocker Spaniel
+english_cocker_spaniel_109.jpg,12,English Cocker Spaniel
+english_cocker_spaniel_126.jpg,12,English Cocker Spaniel
+english_cocker_spaniel_129.jpg,12,English Cocker Spaniel
+english_cocker_spaniel_130.jpg,12,English Cocker Spaniel
+english_cocker_spaniel_134.jpg,12,English Cocker Spaniel
+english_cocker_spaniel_14.jpg,12,English Cocker Spaniel
+english_cocker_spaniel_145.jpg,12,English Cocker Spaniel
+english_cocker_spaniel_146.jpg,12,English Cocker Spaniel
+english_cocker_spaniel_157.jpg,12,English Cocker Spaniel
+english_cocker_spaniel_16.jpg,12,English Cocker Spaniel
+english_cocker_spaniel_180.jpg,12,English Cocker Spaniel
+english_cocker_spaniel_182.jpg,12,English Cocker Spaniel
+english_cocker_spaniel_187.jpg,12,English Cocker Spaniel
+english_cocker_spaniel_189.jpg,12,English Cocker Spaniel
+english_setter_105.jpg,13,English Setter
+english_setter_115.jpg,13,English Setter
+english_setter_116.jpg,13,English Setter
+english_setter_122.jpg,13,English Setter
+english_setter_124.jpg,13,English Setter
+english_setter_126.jpg,13,English Setter
+english_setter_128.jpg,13,English Setter
+english_setter_130.jpg,13,English Setter
+english_setter_133.jpg,13,English Setter
+english_setter_134.jpg,13,English Setter
+english_setter_137.jpg,13,English Setter
+english_setter_138.jpg,13,English Setter
+english_setter_151.jpg,13,English Setter
+english_setter_163.jpg,13,English Setter
+english_setter_168.jpg,13,English Setter
+english_setter_169.jpg,13,English Setter
+english_setter_177.jpg,13,English Setter
+english_setter_179.jpg,13,English Setter
+english_setter_188.jpg,13,English Setter
+english_setter_189.jpg,13,English Setter
+german_shorthaired_109.jpg,14,German Shorthaired
+german_shorthaired_110.jpg,14,German Shorthaired
+german_shorthaired_113.jpg,14,German Shorthaired
+german_shorthaired_114.jpg,14,German Shorthaired
+german_shorthaired_119.jpg,14,German Shorthaired
+german_shorthaired_122.jpg,14,German Shorthaired
+german_shorthaired_123.jpg,14,German Shorthaired
+german_shorthaired_129.jpg,14,German Shorthaired
+german_shorthaired_142.jpg,14,German Shorthaired
+german_shorthaired_154.jpg,14,German Shorthaired
+german_shorthaired_164.jpg,14,German Shorthaired
+german_shorthaired_165.jpg,14,German Shorthaired
+german_shorthaired_166.jpg,14,German Shorthaired
+german_shorthaired_173.jpg,14,German Shorthaired
+german_shorthaired_174.jpg,14,German Shorthaired
+german_shorthaired_175.jpg,14,German Shorthaired
+german_shorthaired_178.jpg,14,German Shorthaired
+german_shorthaired_181.jpg,14,German Shorthaired
+german_shorthaired_189.jpg,14,German Shorthaired
+great_pyrenees_10.jpg,15,Great Pyrenees
+great_pyrenees_110.jpg,15,Great Pyrenees
+great_pyrenees_113.jpg,15,Great Pyrenees
+great_pyrenees_122.jpg,15,Great Pyrenees
+great_pyrenees_133.jpg,15,Great Pyrenees
+great_pyrenees_135.jpg,15,Great Pyrenees
+great_pyrenees_139.jpg,15,Great Pyrenees
+great_pyrenees_141.jpg,15,Great Pyrenees
+great_pyrenees_144.jpg,15,Great Pyrenees
+great_pyrenees_150.jpg,15,Great Pyrenees
+great_pyrenees_153.jpg,15,Great Pyrenees
+great_pyrenees_155.jpg,15,Great Pyrenees
+great_pyrenees_156.jpg,15,Great Pyrenees
+great_pyrenees_157.jpg,15,Great Pyrenees
+great_pyrenees_16.jpg,15,Great Pyrenees
+great_pyrenees_161.jpg,15,Great Pyrenees
+great_pyrenees_163.jpg,15,Great Pyrenees
+great_pyrenees_164.jpg,15,Great Pyrenees
+great_pyrenees_166.jpg,15,Great Pyrenees
+great_pyrenees_180.jpg,15,Great Pyrenees
+havanese_105.jpg,16,Havanese
+havanese_111.jpg,16,Havanese
+havanese_117.jpg,16,Havanese
+havanese_12.jpg,16,Havanese
+havanese_136.jpg,16,Havanese
+havanese_137.jpg,16,Havanese
+havanese_138.jpg,16,Havanese
+havanese_140.jpg,16,Havanese
+havanese_143.jpg,16,Havanese
+havanese_148.jpg,16,Havanese
+havanese_153.jpg,16,Havanese
+havanese_157.jpg,16,Havanese
+havanese_16.jpg,16,Havanese
+havanese_17.jpg,16,Havanese
+havanese_172.jpg,16,Havanese
+havanese_18.jpg,16,Havanese
+havanese_180.jpg,16,Havanese
+havanese_182.jpg,16,Havanese
+havanese_189.jpg,16,Havanese
+havanese_190.jpg,16,Havanese
+japanese_chin_101.jpg,17,Japanese Chin
+japanese_chin_103.jpg,17,Japanese Chin
+japanese_chin_11.jpg,17,Japanese Chin
+japanese_chin_111.jpg,17,Japanese Chin
+japanese_chin_113.jpg,17,Japanese Chin
+japanese_chin_124.jpg,17,Japanese Chin
+japanese_chin_126.jpg,17,Japanese Chin
+japanese_chin_129.jpg,17,Japanese Chin
+japanese_chin_135.jpg,17,Japanese Chin
+japanese_chin_143.jpg,17,Japanese Chin
+japanese_chin_144.jpg,17,Japanese Chin
+japanese_chin_152.jpg,17,Japanese Chin
+japanese_chin_163.jpg,17,Japanese Chin
+japanese_chin_170.jpg,17,Japanese Chin
+japanese_chin_173.jpg,17,Japanese Chin
+japanese_chin_177.jpg,17,Japanese Chin
+japanese_chin_18.jpg,17,Japanese Chin
+japanese_chin_180.jpg,17,Japanese Chin
+japanese_chin_182.jpg,17,Japanese Chin
+keeshond_101.jpg,18,Keeshond
+keeshond_115.jpg,18,Keeshond
+keeshond_118.jpg,18,Keeshond
+keeshond_12.jpg,18,Keeshond
+keeshond_123.jpg,18,Keeshond
+keeshond_127.jpg,18,Keeshond
+keeshond_129.jpg,18,Keeshond
+keeshond_136.jpg,18,Keeshond
+keeshond_137.jpg,18,Keeshond
+keeshond_143.jpg,18,Keeshond
+keeshond_150.jpg,18,Keeshond
+keeshond_172.jpg,18,Keeshond
+keeshond_174.jpg,18,Keeshond
+keeshond_176.jpg,18,Keeshond
+keeshond_178.jpg,18,Keeshond
+keeshond_179.jpg,18,Keeshond
+keeshond_182.jpg,18,Keeshond
+keeshond_186.jpg,18,Keeshond
+keeshond_187.jpg,18,Keeshond
+leonberger_103.jpg,19,Leonberger
+leonberger_118.jpg,19,Leonberger
+leonberger_121.jpg,19,Leonberger
+leonberger_128.jpg,19,Leonberger
+leonberger_130.jpg,19,Leonberger
+leonberger_132.jpg,19,Leonberger
+leonberger_133.jpg,19,Leonberger
+leonberger_144.jpg,19,Leonberger
+leonberger_145.jpg,19,Leonberger
+leonberger_146.jpg,19,Leonberger
+leonberger_15.jpg,19,Leonberger
+leonberger_152.jpg,19,Leonberger
+leonberger_154.jpg,19,Leonberger
+leonberger_155.jpg,19,Leonberger
+leonberger_171.jpg,19,Leonberger
+leonberger_176.jpg,19,Leonberger
+leonberger_177.jpg,19,Leonberger
+leonberger_184.jpg,19,Leonberger
+leonberger_185.jpg,19,Leonberger
+miniature_pinscher_10.jpg,21,Miniature Pinscher
+miniature_pinscher_100.jpg,21,Miniature Pinscher
+miniature_pinscher_113.jpg,21,Miniature Pinscher
+miniature_pinscher_117.jpg,21,Miniature Pinscher
+miniature_pinscher_119.jpg,21,Miniature Pinscher
+miniature_pinscher_12.jpg,21,Miniature Pinscher
+miniature_pinscher_13.jpg,21,Miniature Pinscher
+miniature_pinscher_131.jpg,21,Miniature Pinscher
+miniature_pinscher_144.jpg,21,Miniature Pinscher
+miniature_pinscher_149.jpg,21,Miniature Pinscher
+miniature_pinscher_154.jpg,21,Miniature Pinscher
+miniature_pinscher_159.jpg,21,Miniature Pinscher
+miniature_pinscher_164.jpg,21,Miniature Pinscher
+miniature_pinscher_168.jpg,21,Miniature Pinscher
+miniature_pinscher_169.jpg,21,Miniature Pinscher
+miniature_pinscher_17.jpg,21,Miniature Pinscher
+miniature_pinscher_177.jpg,21,Miniature Pinscher
+miniature_pinscher_180.jpg,21,Miniature Pinscher
+miniature_pinscher_184.jpg,21,Miniature Pinscher
+miniature_pinscher_187.jpg,21,Miniature Pinscher
+newfoundland_100.jpg,22,Newfoundland
+newfoundland_108.jpg,22,Newfoundland
+newfoundland_109.jpg,22,Newfoundland
+newfoundland_11.jpg,22,Newfoundland
+newfoundland_111.jpg,22,Newfoundland
+newfoundland_113.jpg,22,Newfoundland
+newfoundland_119.jpg,22,Newfoundland
+newfoundland_121.jpg,22,Newfoundland
+newfoundland_123.jpg,22,Newfoundland
+newfoundland_13.jpg,22,Newfoundland
+newfoundland_138.jpg,22,Newfoundland
+newfoundland_14.jpg,22,Newfoundland
+newfoundland_140.jpg,22,Newfoundland
+newfoundland_142.jpg,22,Newfoundland
+newfoundland_144.jpg,22,Newfoundland
+newfoundland_16.jpg,22,Newfoundland
+newfoundland_181.jpg,22,Newfoundland
+newfoundland_182.jpg,22,Newfoundland
+newfoundland_183.jpg,22,Newfoundland
+pomeranian_101.jpg,24,Pomeranian
+pomeranian_105.jpg,24,Pomeranian
+pomeranian_106.jpg,24,Pomeranian
+pomeranian_109.jpg,24,Pomeranian
+pomeranian_112.jpg,24,Pomeranian
+pomeranian_113.jpg,24,Pomeranian
+pomeranian_118.jpg,24,Pomeranian
+pomeranian_119.jpg,24,Pomeranian
+pomeranian_127.jpg,24,Pomeranian
+pomeranian_131.jpg,24,Pomeranian
+pomeranian_147.jpg,24,Pomeranian
+pomeranian_15.jpg,24,Pomeranian
+pomeranian_160.jpg,24,Pomeranian
+pomeranian_166.jpg,24,Pomeranian
+pomeranian_170.jpg,24,Pomeranian
+pomeranian_172.jpg,24,Pomeranian
+pomeranian_174.jpg,24,Pomeranian
+pomeranian_177.jpg,24,Pomeranian
+pomeranian_18.jpg,24,Pomeranian
+pomeranian_180.jpg,24,Pomeranian
+pug_101.jpg,25,Pug
+pug_104.jpg,25,Pug
+pug_106.jpg,25,Pug
+pug_109.jpg,25,Pug
+pug_11.jpg,25,Pug
+pug_112.jpg,25,Pug
+pug_125.jpg,25,Pug
+pug_146.jpg,25,Pug
+pug_150.jpg,25,Pug
+pug_154.jpg,25,Pug
+pug_158.jpg,25,Pug
+pug_159.jpg,25,Pug
+pug_166.jpg,25,Pug
+pug_17.jpg,25,Pug
+pug_173.jpg,25,Pug
+pug_179.jpg,25,Pug
+pug_18.jpg,25,Pug
+pug_185.jpg,25,Pug
+pug_186.jpg,25,Pug
+pug_191.jpg,25,Pug
+saint_bernard_102.jpg,28,Saint Bernard
+saint_bernard_103.jpg,28,Saint Bernard
+saint_bernard_108.jpg,28,Saint Bernard
+saint_bernard_109.jpg,28,Saint Bernard
+saint_bernard_113.jpg,28,Saint Bernard
+saint_bernard_114.jpg,28,Saint Bernard
+saint_bernard_115.jpg,28,Saint Bernard
+saint_bernard_118.jpg,28,Saint Bernard
+saint_bernard_12.jpg,28,Saint Bernard
+saint_bernard_140.jpg,28,Saint Bernard
+saint_bernard_142.jpg,28,Saint Bernard
+saint_bernard_145.jpg,28,Saint Bernard
+saint_bernard_155.jpg,28,Saint Bernard
+saint_bernard_162.jpg,28,Saint Bernard
+saint_bernard_163.jpg,28,Saint Bernard
+saint_bernard_168.jpg,28,Saint Bernard
+saint_bernard_170.jpg,28,Saint Bernard
+saint_bernard_182.jpg,28,Saint Bernard
+saint_bernard_185.jpg,28,Saint Bernard
+saint_bernard_188.jpg,28,Saint Bernard
+samoyed_102.jpg,29,Samoyed
+samoyed_110.jpg,29,Samoyed
+samoyed_117.jpg,29,Samoyed
+samoyed_119.jpg,29,Samoyed
+samoyed_12.jpg,29,Samoyed
+samoyed_133.jpg,29,Samoyed
+samoyed_137.jpg,29,Samoyed
+samoyed_144.jpg,29,Samoyed
+samoyed_145.jpg,29,Samoyed
+samoyed_152.jpg,29,Samoyed
+samoyed_155.jpg,29,Samoyed
+samoyed_161.jpg,29,Samoyed
+samoyed_162.jpg,29,Samoyed
+samoyed_164.jpg,29,Samoyed
+samoyed_17.jpg,29,Samoyed
+samoyed_174.jpg,29,Samoyed
+samoyed_177.jpg,29,Samoyed
+samoyed_179.jpg,29,Samoyed
+samoyed_181.jpg,29,Samoyed
+samoyed_190.jpg,29,Samoyed
+scottish_terrier_100.jpg,30,Scottish Terrier
+scottish_terrier_101.jpg,30,Scottish Terrier
+scottish_terrier_102.jpg,30,Scottish Terrier
+scottish_terrier_106.jpg,30,Scottish Terrier
+scottish_terrier_108.jpg,30,Scottish Terrier
+scottish_terrier_110.jpg,30,Scottish Terrier
+scottish_terrier_113.jpg,30,Scottish Terrier
+scottish_terrier_12.jpg,30,Scottish Terrier
+scottish_terrier_124.jpg,30,Scottish Terrier
+scottish_terrier_136.jpg,30,Scottish Terrier
+scottish_terrier_138.jpg,30,Scottish Terrier
+scottish_terrier_14.jpg,30,Scottish Terrier
+scottish_terrier_142.jpg,30,Scottish Terrier
+scottish_terrier_143.jpg,30,Scottish Terrier
+scottish_terrier_154.jpg,30,Scottish Terrier
+scottish_terrier_163.jpg,30,Scottish Terrier
+scottish_terrier_172.jpg,30,Scottish Terrier
+scottish_terrier_174.jpg,30,Scottish Terrier
+scottish_terrier_176.jpg,30,Scottish Terrier
+scottish_terrier_178.jpg,30,Scottish Terrier
+shiba_inu_100.jpg,31,Shiba Inu
+shiba_inu_103.jpg,31,Shiba Inu
+shiba_inu_112.jpg,31,Shiba Inu
+shiba_inu_113.jpg,31,Shiba Inu
+shiba_inu_118.jpg,31,Shiba Inu
+shiba_inu_119.jpg,31,Shiba Inu
+shiba_inu_122.jpg,31,Shiba Inu
+shiba_inu_134.jpg,31,Shiba Inu
+shiba_inu_142.jpg,31,Shiba Inu
+shiba_inu_143.jpg,31,Shiba Inu
+shiba_inu_150.jpg,31,Shiba Inu
+shiba_inu_155.jpg,31,Shiba Inu
+shiba_inu_156.jpg,31,Shiba Inu
+shiba_inu_160.jpg,31,Shiba Inu
+shiba_inu_164.jpg,31,Shiba Inu
+shiba_inu_168.jpg,31,Shiba Inu
+shiba_inu_170.jpg,31,Shiba Inu
+shiba_inu_171.jpg,31,Shiba Inu
+shiba_inu_186.jpg,31,Shiba Inu
+shiba_inu_193.jpg,31,Shiba Inu
+staffordshire_bull_terrier_106.jpg,34,Staffordshire Bull Terrier
+staffordshire_bull_terrier_116.jpg,34,Staffordshire Bull Terrier
+staffordshire_bull_terrier_117.jpg,34,Staffordshire Bull Terrier
+staffordshire_bull_terrier_118.jpg,34,Staffordshire Bull Terrier
+staffordshire_bull_terrier_125.jpg,34,Staffordshire Bull Terrier
+staffordshire_bull_terrier_126.jpg,34,Staffordshire Bull Terrier
+staffordshire_bull_terrier_130.jpg,34,Staffordshire Bull Terrier
+staffordshire_bull_terrier_131.jpg,34,Staffordshire Bull Terrier
+staffordshire_bull_terrier_133.jpg,34,Staffordshire Bull Terrier
+staffordshire_bull_terrier_135.jpg,34,Staffordshire Bull Terrier
+staffordshire_bull_terrier_139.jpg,34,Staffordshire Bull Terrier
+staffordshire_bull_terrier_143.jpg,34,Staffordshire Bull Terrier
+staffordshire_bull_terrier_154.jpg,34,Staffordshire Bull Terrier
+staffordshire_bull_terrier_159.jpg,34,Staffordshire Bull Terrier
+staffordshire_bull_terrier_165.jpg,34,Staffordshire Bull Terrier
+staffordshire_bull_terrier_168.jpg,34,Staffordshire Bull Terrier
+staffordshire_bull_terrier_173.jpg,34,Staffordshire Bull Terrier
+staffordshire_bull_terrier_191.jpg,34,Staffordshire Bull Terrier
+staffordshire_bull_terrier_197.jpg,34,Staffordshire Bull Terrier
+staffordshire_bull_terrier_199.jpg,34,Staffordshire Bull Terrier
+wheaten_terrier_10.jpg,35,Wheaten Terrier
+wheaten_terrier_104.jpg,35,Wheaten Terrier
+wheaten_terrier_107.jpg,35,Wheaten Terrier
+wheaten_terrier_110.jpg,35,Wheaten Terrier
+wheaten_terrier_115.jpg,35,Wheaten Terrier
+wheaten_terrier_117.jpg,35,Wheaten Terrier
+wheaten_terrier_119.jpg,35,Wheaten Terrier
+wheaten_terrier_121.jpg,35,Wheaten Terrier
+wheaten_terrier_125.jpg,35,Wheaten Terrier
+wheaten_terrier_132.jpg,35,Wheaten Terrier
+wheaten_terrier_133.jpg,35,Wheaten Terrier
+wheaten_terrier_140.jpg,35,Wheaten Terrier
+wheaten_terrier_142.jpg,35,Wheaten Terrier
+wheaten_terrier_149.jpg,35,Wheaten Terrier
+wheaten_terrier_158.jpg,35,Wheaten Terrier
+wheaten_terrier_174.jpg,35,Wheaten Terrier
+wheaten_terrier_177.jpg,35,Wheaten Terrier
+wheaten_terrier_178.jpg,35,Wheaten Terrier
+wheaten_terrier_179.jpg,35,Wheaten Terrier
+wheaten_terrier_188.jpg,35,Wheaten Terrier
+yorkshire_terrier_100.jpg,36,Yorkshire Terrier
+yorkshire_terrier_103.jpg,36,Yorkshire Terrier
+yorkshire_terrier_104.jpg,36,Yorkshire Terrier
+yorkshire_terrier_107.jpg,36,Yorkshire Terrier
+yorkshire_terrier_108.jpg,36,Yorkshire Terrier
+yorkshire_terrier_111.jpg,36,Yorkshire Terrier
+yorkshire_terrier_113.jpg,36,Yorkshire Terrier
+yorkshire_terrier_120.jpg,36,Yorkshire Terrier
+yorkshire_terrier_127.jpg,36,Yorkshire Terrier
+yorkshire_terrier_130.jpg,36,Yorkshire Terrier
+yorkshire_terrier_131.jpg,36,Yorkshire Terrier
+yorkshire_terrier_132.jpg,36,Yorkshire Terrier
+yorkshire_terrier_133.jpg,36,Yorkshire Terrier
+yorkshire_terrier_141.jpg,36,Yorkshire Terrier
+yorkshire_terrier_15.jpg,36,Yorkshire Terrier
+yorkshire_terrier_154.jpg,36,Yorkshire Terrier
+yorkshire_terrier_157.jpg,36,Yorkshire Terrier
+yorkshire_terrier_166.jpg,36,Yorkshire Terrier
+yorkshire_terrier_170.jpg,36,Yorkshire Terrier
+yorkshire_terrier_190.jpg,36,Yorkshire Terrier
