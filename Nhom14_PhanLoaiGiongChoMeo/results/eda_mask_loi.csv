@@ -1,0 +1,15 @@
+split,file,class
+trainval,saint_bernard_108.jpg,Saint Bernard
+trainval,Egyptian_Mau_162.jpg,Egyptian Mau
+trainval,Egyptian_Mau_165.jpg,Egyptian Mau
+trainval,Egyptian_Mau_196.jpg,Egyptian Mau
+trainval,leonberger_18.jpg,Leonberger
+trainval,miniature_pinscher_14.jpg,Miniature Pinscher
+trainval,saint_bernard_15.jpg,Saint Bernard
+test,Egyptian_Mau_20.jpg,Egyptian Mau
+test,japanese_chin_199.jpg,Japanese Chin
+test,keeshond_7.jpg,Keeshond
+test,Persian_259.jpg,Persian
+test,saint_bernard_60.jpg,Saint Bernard
+test,saint_bernard_78.jpg,Saint Bernard
+test,wheaten_terrier_195.jpg,Wheaten Terrier

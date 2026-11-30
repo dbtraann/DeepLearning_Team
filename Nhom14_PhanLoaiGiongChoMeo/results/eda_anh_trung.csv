@@ -1,0 +1,46 @@
+anh_1,tap_1,lop_1,anh_2,tap_2,lop_2,khoang_cach,kieu
+Abyssinian_11.jpg,trainval,Abyssinian,Abyssinian_177.jpg,trainval,Abyssinian,0,trong trainval
+Abyssinian_122.jpg,trainval,Abyssinian,Abyssinian_172.jpg,trainval,Abyssinian,2,trong trainval
+Bombay_107.jpg,trainval,Bombay,Bombay_132.jpg,trainval,Bombay,0,trong trainval
+Bombay_107.jpg,trainval,Bombay,Bombay_19.jpg,trainval,Bombay,0,trong trainval
+Bombay_113.jpg,trainval,Bombay,Bombay_157.jpg,trainval,Bombay,0,trong trainval
+Bombay_114.jpg,trainval,Bombay,Bombay_139.jpg,trainval,Bombay,2,trong trainval
+Bombay_132.jpg,trainval,Bombay,Bombay_19.jpg,trainval,Bombay,0,trong trainval
+Bombay_136.jpg,trainval,Bombay,Bombay_150.jpg,trainval,Bombay,0,trong trainval
+Bombay_146.jpg,trainval,Bombay,Bombay_82.jpg,test,Bombay,0,trainval - test (rò rỉ)
+Egyptian_Mau_138.jpg,trainval,Egyptian Mau,Egyptian_Mau_219.jpg,test,Egyptian Mau,0,trainval - test (rò rỉ)
+japanese_chin_137.jpg,trainval,Japanese Chin,japanese_chin_85.jpg,test,Japanese Chin,0,trainval - test (rò rỉ)
+japanese_chin_140.jpg,trainval,Japanese Chin,japanese_chin_88.jpg,test,Japanese Chin,0,trainval - test (rò rỉ)
+keeshond_101.jpg,trainval,Keeshond,keeshond_162.jpg,trainval,Keeshond,0,trong trainval
+keeshond_103.jpg,trainval,Keeshond,keeshond_167.jpg,trainval,Keeshond,0,trong trainval
+keeshond_104.jpg,trainval,Keeshond,keeshond_170.jpg,trainval,Keeshond,0,trong trainval
+keeshond_140.jpg,trainval,Keeshond,keeshond_97.jpg,test,Keeshond,0,trainval - test (rò rỉ)
+keeshond_141.jpg,trainval,Keeshond,keeshond_47.jpg,test,Keeshond,0,trainval - test (rò rỉ)
+Abyssinian_151.jpg,trainval,Abyssinian,Abyssinian_99.jpg,test,Abyssinian,4,trainval - test (rò rỉ)
+boxer_162.jpg,trainval,Boxer,boxer_172.jpg,trainval,Boxer,2,trong trainval
+British_Shorthair_160.jpg,trainval,British Shorthair,British_Shorthair_278.jpg,test,British Shorthair,0,trainval - test (rò rỉ)
+British_Shorthair_186.jpg,trainval,British Shorthair,British_Shorthair_271.jpg,test,British Shorthair,0,trainval - test (rò rỉ)
+Egyptian_Mau_186.jpg,trainval,Egyptian Mau,Egyptian_Mau_6.jpg,test,Egyptian Mau,0,trainval - test (rò rỉ)
+german_shorthaired_150.jpg,trainval,German Shorthaired,german_shorthaired_3.jpg,test,German Shorthaired,0,trainval - test (rò rỉ)
+german_shorthaired_179.jpg,trainval,German Shorthaired,german_shorthaired_19.jpg,test,German Shorthaired,0,trainval - test (rò rỉ)
+german_shorthaired_180.jpg,trainval,German Shorthaired,german_shorthaired_20.jpg,test,German Shorthaired,0,trainval - test (rò rỉ)
+great_pyrenees_173.jpg,trainval,Great Pyrenees,great_pyrenees_89.jpg,test,Great Pyrenees,0,trainval - test (rò rỉ)
+japanese_chin_158.jpg,trainval,Japanese Chin,japanese_chin_81.jpg,test,Japanese Chin,0,trainval - test (rò rỉ)
+japanese_chin_176.jpg,trainval,Japanese Chin,japanese_chin_20.jpg,test,Japanese Chin,0,trainval - test (rò rỉ)
+japanese_chin_187.jpg,trainval,Japanese Chin,japanese_chin_200.jpg,test,Japanese Chin,0,trainval - test (rò rỉ)
+japanese_chin_188.jpg,trainval,Japanese Chin,japanese_chin_78.jpg,test,Japanese Chin,0,trainval - test (rò rỉ)
+keeshond_152.jpg,trainval,Keeshond,keeshond_99.jpg,test,Keeshond,0,trainval - test (rò rỉ)
+keeshond_175.jpg,trainval,Keeshond,keeshond_27.jpg,test,Keeshond,0,trainval - test (rò rỉ)
+leonberger_187.jpg,trainval,Leonberger,leonberger_1.jpg,test,Leonberger,0,trainval - test (rò rỉ)
+leonberger_189.jpg,trainval,Leonberger,leonberger_2.jpg,test,Leonberger,0,trainval - test (rò rỉ)
+newfoundland_149.jpg,trainval,Newfoundland,newfoundland_172.jpg,trainval,Newfoundland,4,trong trainval
+newfoundland_149.jpg,trainval,Newfoundland,newfoundland_2.jpg,test,Newfoundland,0,trainval - test (rò rỉ)
+newfoundland_172.jpg,trainval,Newfoundland,newfoundland_2.jpg,test,Newfoundland,4,trainval - test (rò rỉ)
+Abyssinian_24.jpg,test,Abyssinian,Abyssinian_56.jpg,test,Abyssinian,2,trong test
+Abyssinian_40.jpg,test,Abyssinian,Abyssinian_63.jpg,test,Abyssinian,0,trong test
+Abyssinian_5.jpg,test,Abyssinian,Abyssinian_87.jpg,test,Abyssinian,0,trong test
+Birman_199.jpg,test,Birman,Birman_25.jpg,test,Birman,0,trong test
+Bombay_38.jpg,test,Bombay,Bombay_57.jpg,test,Bombay,2,trong test
+Bombay_79.jpg,test,Bombay,Bombay_97.jpg,test,Bombay,0,trong test
+japanese_chin_194.jpg,test,Japanese Chin,japanese_chin_79.jpg,test,Japanese Chin,0,trong test
+scottish_terrier_78.jpg,test,Scottish Terrier,scottish_terrier_94.jpg,test,Scottish Terrier,0,trong test
