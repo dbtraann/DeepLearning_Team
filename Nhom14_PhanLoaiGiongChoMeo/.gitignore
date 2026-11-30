@@ -1,0 +1,6 @@
+# Dữ liệu và checkpoint không đưa lên GitHub
+data/raw/
+*.tar.gz
+*.pt
+*.pth
+checkpoints/
