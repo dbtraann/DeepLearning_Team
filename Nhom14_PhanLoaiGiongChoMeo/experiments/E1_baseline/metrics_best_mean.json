@@ -1,0 +1,38 @@
+{
+  "exp_name": "E1_baseline",
+  "seeds": [
+    42,
+    123,
+    2026
+  ],
+  "n_seeds": 3,
+  "params": 398405,
+  "valid_f1": {
+    "mean": 0.3224,
+    "std": 0.0131
+  },
+  "valid_acc": {
+    "mean": 0.3383,
+    "std": 0.0138
+  },
+  "test_f1": {
+    "mean": 0.2435,
+    "std": 0.0112
+  },
+  "test_acc": {
+    "mean": 0.2528,
+    "std": 0.0118
+  },
+  "best_epoch": {
+    "mean": 29.0,
+    "std": 1.0
+  },
+  "train_time_s": {
+    "mean": 265.0667,
+    "std": 11.3103
+  },
+  "latency_ms": {
+    "mean": 1.0653,
+    "std": 0.0781
+  }
+}
