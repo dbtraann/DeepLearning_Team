@@ -1,0 +1,38 @@
+{
+  "exp_name": "E2_resnet18_full",
+  "seeds": [
+    42,
+    123,
+    2026
+  ],
+  "n_seeds": 3,
+  "params": 11195493,
+  "valid_f1": {
+    "mean": 0.9178,
+    "std": 0.0083
+  },
+  "valid_acc": {
+    "mean": 0.9177,
+    "std": 0.0086
+  },
+  "test_f1": {
+    "mean": 0.8808,
+    "std": 0.0083
+  },
+  "test_acc": {
+    "mean": 0.8826,
+    "std": 0.0078
+  },
+  "best_epoch": {
+    "mean": 17.3333,
+    "std": 10.0167
+  },
+  "train_time_s": {
+    "mean": 132.1333,
+    "std": 40.1042
+  },
+  "latency_ms": {
+    "mean": 2.8397,
+    "std": 0.2489
+  }
+}

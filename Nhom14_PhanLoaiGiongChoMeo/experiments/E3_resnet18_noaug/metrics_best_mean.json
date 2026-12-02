@@ -1,0 +1,38 @@
+{
+  "exp_name": "E3_resnet18_noaug",
+  "seeds": [
+    42,
+    123,
+    2026
+  ],
+  "n_seeds": 3,
+  "params": 11195493,
+  "valid_f1": {
+    "mean": 0.9177,
+    "std": 0.011
+  },
+  "valid_acc": {
+    "mean": 0.9181,
+    "std": 0.0112
+  },
+  "test_f1": {
+    "mean": 0.8835,
+    "std": 0.0041
+  },
+  "test_acc": {
+    "mean": 0.8859,
+    "std": 0.0038
+  },
+  "best_epoch": {
+    "mean": 4.6667,
+    "std": 1.5275
+  },
+  "train_time_s": {
+    "mean": 72.2333,
+    "std": 7.4742
+  },
+  "latency_ms": {
+    "mean": 2.632,
+    "std": 0.4085
+  }
+}

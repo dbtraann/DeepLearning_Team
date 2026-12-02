@@ -1,0 +1,27 @@
+{
+  "exp_name": "E2_resnet18_full",
+  "model": "resnet18",
+  "pretrained": true,
+  "freeze_backbone": false,
+  "augment": true,
+  "crop_scale": [
+    0.5,
+    1.0
+  ],
+  "img_size": 224,
+  "batch_size": 32,
+  "epochs": 30,
+  "lr": 0.001,
+  "lr_backbone": 0.0001,
+  "weight_decay": 0.0001,
+  "optimizer": "AdamW",
+  "scheduler": "CosineAnnealingLR",
+  "patience": 7,
+  "amp": true,
+  "num_workers": 4,
+  "seeds": [
+    42,
+    123,
+    2026
+  ]
+}
