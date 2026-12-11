@@ -1,0 +1,38 @@
+{
+  "exp_name": "E5_efficientnet_b0",
+  "seeds": [
+    42,
+    123,
+    2026
+  ],
+  "n_seeds": 3,
+  "params": 4054945,
+  "valid_f1": {
+    "mean": 0.9409,
+    "std": 0.003
+  },
+  "valid_acc": {
+    "mean": 0.9406,
+    "std": 0.0029
+  },
+  "test_f1": {
+    "mean": 0.9039,
+    "std": 0.0068
+  },
+  "test_acc": {
+    "mean": 0.9051,
+    "std": 0.0068
+  },
+  "best_epoch": {
+    "mean": 9.6667,
+    "std": 3.7859
+  },
+  "train_time_s": {
+    "mean": 175.6667,
+    "std": 82.5328
+  },
+  "latency_ms": {
+    "mean": 6.1303,
+    "std": 0.134
+  }
+}
