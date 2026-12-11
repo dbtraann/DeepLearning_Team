@@ -92,6 +92,10 @@ def run_epoch(model, loader, criterion, device, optimizer=None, scaler=None, use
     """Chạy 1 epoch. Có optimizer -> train, không có -> đánh giá. Trả về loss, acc, macro-F1, nhãn, dự đoán, xác suất."""
     training = optimizer is not None
     model.train(training)
+    if training:   # E4: BatchNorm của backbone đã đóng băng thì giữ nguyên thống kê ImageNet
+        for m in model.modules():
+            if isinstance(m, torch.nn.BatchNorm2d) and not m.weight.requires_grad:
+                m.eval()
     tong_loss, y_true, y_pred, y_prob = 0.0, [], [], []
     with torch.set_grad_enabled(training):
         for x, y in loader:

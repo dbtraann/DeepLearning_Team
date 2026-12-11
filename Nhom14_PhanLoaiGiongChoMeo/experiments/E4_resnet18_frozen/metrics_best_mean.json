@@ -1,0 +1,38 @@
+{
+  "exp_name": "E4_resnet18_frozen",
+  "seeds": [
+    42,
+    123,
+    2026
+  ],
+  "n_seeds": 3,
+  "params": 11195493,
+  "valid_f1": {
+    "mean": 0.9333,
+    "std": 0.0041
+  },
+  "valid_acc": {
+    "mean": 0.9333,
+    "std": 0.0042
+  },
+  "test_f1": {
+    "mean": 0.886,
+    "std": 0.0052
+  },
+  "test_acc": {
+    "mean": 0.8878,
+    "std": 0.0043
+  },
+  "best_epoch": {
+    "mean": 18.3333,
+    "std": 5.6862
+  },
+  "train_time_s": {
+    "mean": 225.6333,
+    "std": 38.0558
+  },
+  "latency_ms": {
+    "mean": 5.518,
+    "std": 2.1328
+  }
+}
