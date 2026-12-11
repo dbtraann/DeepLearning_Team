@@ -1,0 +1,38 @@
+class,loai,f1_mean,f1_std
+American Pit Bull Terrier,Chó,0.6505,0.0214
+Staffordshire Bull Terrier,Chó,0.6506,0.0223
+Ragdoll,Mèo,0.7576,0.0399
+American Bulldog,Chó,0.8105,0.0187
+Bengal,Mèo,0.8154,0.0373
+Birman,Mèo,0.8301,0.001
+Maine Coon,Mèo,0.866,0.0317
+Abyssinian,Mèo,0.8747,0.0444
+Beagle,Chó,0.8778,0.0147
+Boxer,Chó,0.8861,0.01
+Siamese,Mèo,0.8903,0.0405
+Persian,Mèo,0.8904,0.0143
+British Shorthair,Mèo,0.8925,0.0196
+Chihuahua,Chó,0.8953,0.0053
+Egyptian Mau,Mèo,0.8985,0.0073
+Bombay,Mèo,0.8995,0.0296
+Russian Blue,Mèo,0.9026,0.0137
+German Shorthaired,Chó,0.9173,0.0108
+Miniature Pinscher,Chó,0.9181,0.028
+Basset Hound,Chó,0.9221,0.0004
+Havanese,Chó,0.9236,0.005
+English Cocker Spaniel,Chó,0.9381,0.0171
+Pomeranian,Chó,0.9393,0.0206
+Wheaten Terrier,Chó,0.9488,0.0099
+English Setter,Chó,0.949,0.0099
+Sphynx,Mèo,0.9558,0.0079
+Saint Bernard,Chó,0.9563,0.008
+Shiba Inu,Chó,0.9602,0.0094
+Samoyed,Chó,0.9658,0.0094
+Newfoundland,Chó,0.9752,0.0084
+Scottish Terrier,Chó,0.9782,0.0105
+Yorkshire Terrier,Chó,0.9785,0.0057
+Great Pyrenees,Chó,0.9796,0.0092
+Japanese Chin,Chó,0.9802,0.0085
+Pug,Chó,0.9817,0.0028
+Leonberger,Chó,0.9899,0.0051
+Keeshond,Chó,0.9983,0.0029
