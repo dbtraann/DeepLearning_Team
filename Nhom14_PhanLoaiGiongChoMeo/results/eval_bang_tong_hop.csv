@@ -1,0 +1,6 @@
+exp_name,mo_ta,model,pretrained,freeze_backbone,augment,n_seeds,params,trainable_params,valid_f1_mean,valid_f1_std,test_acc_mean,test_acc_std,test_f1_mean,test_f1_std,best_epoch_mean,best_epoch_std,train_time_s_mean,train_time_s_std,latency_ms_mean,latency_ms_std
+E1_baseline,E1 SimpleCNN (từ đầu),simple_cnn,False,False,True,3,398405,398405,0.3267,0.0143,0.2492,0.0145,0.2375,0.0184,27.0,3.6056,153.3,1.4933,1.6423,0.102
+E2_resnet18_full,E2 ResNet-18 (full + aug),resnet18,True,False,True,3,11195493,11195493,0.9178,0.0083,0.8826,0.0078,0.8808,0.0083,17.3333,10.0167,132.1333,40.1042,2.8397,0.2489
+E3_resnet18_noaug,E3 ResNet-18 (bỏ aug),resnet18,True,False,False,3,11195493,11195493,0.9177,0.011,0.8859,0.0038,0.8835,0.0041,4.6667,1.5275,72.2333,7.4742,2.632,0.4085
+E4_resnet18_frozen,E4 ResNet-18 (freeze),resnet18,True,True,True,3,11195493,18981,0.9333,0.0041,0.8878,0.0043,0.886,0.0052,18.3333,5.6862,225.6333,38.0558,5.518,2.1328
+E5_efficientnet_b0,E5 EfficientNet-B0 (full + aug),efficientnet_b0,True,False,True,3,4054945,4054945,0.9409,0.003,0.9051,0.0068,0.9039,0.0068,9.6667,3.7859,175.6667,82.5328,6.1303,0.134
