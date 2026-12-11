@@ -1,0 +1,6 @@
+exp_name,mo_ta,n_anh_nho,acc_con_vat_nho,acc_binh_thuong,chenh_lech
+E1_baseline,E1 SimpleCNN (từ đầu),70,0.0429,0.2526,-0.2097
+E2_resnet18_full,E2 ResNet-18 (full + aug),70,0.6714,0.8868,-0.2154
+E3_resnet18_noaug,E3 ResNet-18 (bỏ aug),70,0.7857,0.8879,-0.1022
+E4_resnet18_frozen,E4 ResNet-18 (freeze),70,0.7381,0.8909,-0.1528
+E5_efficientnet_b0,E5 EfficientNet-B0 (full + aug),70,0.8095,0.9069,-0.0974

@@ -1,0 +1,6 @@
+exp_name,mo_ta,cat_f1_mean,cat_f1_std,dog_f1_mean,dog_f1_std
+E1_baseline,E1 SimpleCNN (từ đầu),0.2951,0.0185,0.2098,0.0185
+E2_resnet18_full,E2 ResNet-18 (full + aug),0.8602,0.0101,0.8907,0.0075
+E3_resnet18_noaug,E3 ResNet-18 (bỏ aug),0.8505,0.0034,0.8994,0.0047
+E4_resnet18_frozen,E4 ResNet-18 (freeze),0.8327,0.007,0.9116,0.0047
+E5_efficientnet_b0,E5 EfficientNet-B0 (full + aug),0.8728,0.0177,0.9188,0.0031
