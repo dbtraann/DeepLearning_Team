@@ -76,13 +76,14 @@ def make_eval_loader(split, cfg):
 
 
 def make_optimizer(model, cfg):
-    """AdamW. Nếu có lr_backbone (fine-tune mô hình pretrained) thì backbone dùng lr nhỏ hơn lớp FC."""
+    """AdamW. Nếu có lr_backbone (fine-tune mô hình pretrained) thì backbone dùng lr nhỏ hơn lớp phân loại cuối."""
     params = [p for p in model.parameters() if p.requires_grad]
-    if cfg.get('lr_backbone') and hasattr(model, 'fc'):
-        fc_ids = {id(p) for p in model.fc.parameters()}
+    head = getattr(model, 'fc', None) or getattr(model, 'classifier', None)
+    if cfg.get('lr_backbone') and head is not None:
+        head_ids = {id(p) for p in head.parameters()}
         groups = [
-            {'params': [p for p in params if id(p) not in fc_ids], 'lr': cfg['lr_backbone']},
-            {'params': [p for p in params if id(p) in fc_ids], 'lr': cfg['lr']},
+            {'params': [p for p in params if id(p) not in head_ids], 'lr': cfg['lr_backbone']},
+            {'params': [p for p in params if id(p) in head_ids], 'lr': cfg['lr']},
         ]
         return torch.optim.AdamW(groups, weight_decay=cfg['weight_decay'])
     return torch.optim.AdamW(params, lr=cfg['lr'], weight_decay=cfg['weight_decay'])
