@@ -1,11 +1,14 @@
-# Môi trường: conda env "petbreed", Python 3.12, Windows, GPU NVIDIA (CUDA 13.4)
-# Cài PyTorch có GPU:  pip install torch torchvision --index-url https://download.pytorch.org/whl/cu134
-torch==2.15.0
+# Cài PyTorch có GPU phù hợp phiên bản CUDA của máy (xem https://pytorch.org/get-started/locally/)
+# Ví dụ CUDA 12.6: pip install torch torchvision --index-url https://download.pytorch.org/whl/cu126
+# Ví dụ CUDA 13.4: pip install torch torchvision --index-url https://download.pytorch.org/whl/cu134
+torch>=2.1.0
 torchvision
 numpy
 pandas
 matplotlib
+seaborn
 pillow
 scikit-learn
 imagehash
+grad-cam
 ipykernel
