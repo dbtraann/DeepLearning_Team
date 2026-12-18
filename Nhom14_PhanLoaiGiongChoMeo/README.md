@@ -157,6 +157,11 @@ Các tệp trọng số `best_model_seed<S>.pt` không đưa lên GitHub mà lư
 
 ---
 
+## 8. Công cụ AI được sử dụng
+
+- **Claude:** Hỗ trợ tham khảo cú pháp, gợi ý và sửa lỗi mã nguồn.
+- **ChatGPT:** Hỗ trợ rà soát nội dung báo cáo, slide và tài liệu hướng dẫn.
+
 
 
 
