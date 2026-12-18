@@ -11,4 +11,5 @@ pillow
 scikit-learn
 imagehash
 grad-cam
+gradio
 ipykernel

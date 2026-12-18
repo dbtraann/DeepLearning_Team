@@ -42,6 +42,7 @@ Nhom14_PhanLoaiGiongChoMeo/
 ├── notebooks/              # Các notebook 01–08 từ EDA, thực nghiệm đến phân tích lỗi
 ├── figures/                # Biểu đồ EDA, đường cong học tập, ma trận nhầm lẫn và Grad-CAM
 ├── results/                # Bảng thống kê EDA và bảng tổng hợp đánh giá
+├── app.py                  # Ứng dụng minh họa Gradio so sánh 5 mô hình E1–E5
 ├── requirements.txt
 └── README.md
 ```
@@ -116,6 +117,14 @@ python -m evaluate.gradcam
 
 Quy trình thực nghiệm cũng được trình bày tuần tự trong 8 notebook tại `notebooks/`: `01_eda.ipynb`, `02_kiem_tra_pipeline.ipynb`, `03_E1_SimpleCNN.ipynb`, `04_E2_ResNet18_Full.ipynb`, `05_E3_ResNet18_NoAug.ipynb`, `06_E4_ResNet18_Frozen.ipynb`, `07_E5_EfficientNetB0.ipynb` và `08_tong_hop_phan_tich_loi.ipynb`.
 
+### 4.5. Khởi chạy ứng dụng minh họa Gradio
+
+Sau khi đã có tệp trọng số `best_model_seed42.pt` trong các thư mục `experiments/<exp_name>/`, chạy lệnh sau để mở giao diện web so sánh trực tiếp năm mô hình tại địa chỉ `http://127.0.0.1:7860`:
+
+```powershell
+python app.py
+```
+
 ---
 
 ## 5. Kết quả thực nghiệm trên 3 hạt giống 42, 123, 2026
@@ -144,7 +153,7 @@ Các tệp trọng số `best_model_seed<S>.pt` không đưa lên GitHub mà lư
 
 - **Dữ liệu:** O. M. Parkhi, A. Vedaldi, A. Zisserman, C. V. Jawahar, *Cats and Dogs*, CVPR 2012 — https://www.robots.ox.ac.uk/~vgg/data/pets/ — giấy phép CC BY-SA 4.0.
 - **Trọng số pretrained:** `ResNet18_Weights.IMAGENET1K_V1` theo K. He et al., CVPR 2016 và `EfficientNet_B0_Weights.IMAGENET1K_V1` theo M. Tan và Q. V. Le, ICML 2019 từ thư viện torchvision.
-- **Thư viện tham khảo:** PyTorch và torchvision tại https://pytorch.org/vision/stable/models.html, `pytorch-grad-cam` tại https://github.com/jacobgil/pytorch-grad-cam, `scikit-learn` tại https://scikit-learn.org/, `imagehash` tại https://github.com/JohannesBuchner/imagehash.
+- **Thư viện tham khảo:** PyTorch và torchvision tại https://pytorch.org/vision/stable/models.html, `pytorch-grad-cam` tại https://github.com/jacobgil/pytorch-grad-cam, `scikit-learn` tại https://scikit-learn.org/, `imagehash` tại https://github.com/JohannesBuchner/imagehash và Gradio tại https://www.gradio.app.
 
 ---
 
